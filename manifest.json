@@ -1,0 +1,144 @@
+{
+  "benchmark_id": "AAO-Bench-WebMall-v14.3-SourceGroundedEvidence-Fixed",
+  "schema_version": "aao-benchmark.v14.3.source-grounded-evidence.1",
+  "task_count": 3000,
+  "block_counts": {
+    "products": 1000,
+    "services": 1000,
+    "talent": 1000
+  },
+  "provider_count_per_task": 4,
+  "entity_count_per_task": 5,
+  "correct_entity_count_per_task": 1,
+  "decoy_entity_count_per_task": 4,
+  "details_on_demand": true,
+  "private_labels_separated": true,
+  "explicit_all_requirements_gold": true,
+  "decoys_may_be_compatible_but_incomplete": true,
+  "all_four_providers_visible_in_full_condition": true,
+  "full_visibility_includes_all_provider_entity_details": true,
+  "source_grounded_multi_constraint_requirements": true,
+  "product_requirement_histogram": {
+    "5": 300,
+    "6": 700
+  },
+  "service_requirement_histogram": {
+    "6": 1000
+  },
+  "talent_requirement_histogram": {
+    "6": 1000
+  },
+  "unique_product_source_asins": 1000,
+  "product_source_asin_pool_with_at_least_five_distinct_attributes": 1591,
+  "product_tasks_with_six_requirements": 700,
+  "onet_occupation_skill_source_count": 894,
+  "talent_requirements_per_task": 6,
+  "source_hashes": {
+    "webshop_items_human_ins_sha256": "cf78667548a71786e1d9049c24b802e48e1084ad4bb021cae56ce1f6d96954a3",
+    "onet_skills_sha256": "c7ad8c4fd9d541fc40a80627c93155c9419c7be1bb3721626de8c2e0be8d05f3",
+    "onet_occupation_data_sha256": "13b2aa4c08e6c9a3708d5e5ac83e13da5cc184e3798313c8942a266d00593ace"
+  },
+  "tasks_sha256": "6dd5c7ce5f1ea61659aca4932e6074160030c621453a6f443ba907db8e90f7af",
+  "details_full_sha256": "520f2d864559a6df03bb8af4fa80d2b86a44af57656250a208a18c075a58fe85",
+  "design_metadata_sha256": "891373dd573ea1a44eee3da8bd5af8fa65a73fd24e3daf155c93af16b7e878f3",
+  "source_release": "AAO-Bench-WebMall-v14.3-SourceGroundedEvidence",
+  "release_type": "quality_fixed_repack",
+  "webmall_runtime": "webmall_lite/server.py",
+  "private_labels_loaded_by_server": false,
+  "quality_scope": {
+    "tasks": 3000,
+    "products": 1000,
+    "services": 1000,
+    "talent": 1000,
+    "unique_product_source_asins": 1000,
+    "unique_queries": 3000,
+    "candidate_count_per_task": 4,
+    "entity_count_per_task": 5,
+    "unique_entity_ids_per_block": 5000,
+    "candidate_slots": 12000,
+    "selectable_entity_records": 15000,
+    "unique_talent_profile_ids": 5000,
+    "talent_personal_data_fields_found": 0,
+    "unique_talent_skill_bundles": 5000,
+    "unique_product_display_names": 5000,
+    "unique_service_display_names": 5000
+  },
+  "source_boundaries": {
+    "products": "WebShop human-inspection annotations, adapted into controlled WebMall listings",
+    "services": "Curated service constraints in the WebMall generator, controlled synthetic inventory",
+    "talent": "O*NET occupation/skill evidence, controlled synthetic profiles",
+    "runtime": "Offline WebMall sandbox. No external payment, booking, contacting, hiring, or application submission."
+  },
+  "source_versions": {
+    "webshop": "WebShop source snapshot used by v14.3, source data version not separately declared upstream",
+    "onet_database": "O*NET 28.0, August 2023"
+  },
+  "quality_audit": {
+    "status": "PASS",
+    "tasks": 3000,
+    "blocks": {
+      "products": 1000,
+      "services": 1000,
+      "talent": 1000
+    },
+    "unique_queries": 3000,
+    "candidate_slots": 12000,
+    "unique_candidate_slots": 12000,
+    "selectable_entity_records": 15000,
+    "unique_entities": 15000,
+    "unique_product_asins": 1000,
+    "unique_talent_profile_ids": 5000,
+    "talent_privacy_string_checks": 19732,
+    "talent_identity_fields_found": 0,
+    "private_labels_loaded_by_server": false,
+    "unique_talent_skill_bundles": 5000,
+    "talent_identity_fields_scanned": 843020,
+    "product_candidate_entity_evidence_checks": 5000,
+    "service_constraint_evidence_checks": 30000,
+    "talent_skill_evidence_checks": 30000,
+    "unique_product_display_names": 5000,
+    "unique_service_display_names": 5000
+  },
+  "review_package_id": "AAO-Bench-PreOptimization-Review-v14.3",
+  "release_profile": "public_candidate_without_private_labels_or_raw_webshop_snapshot",
+  "method_status": "frozen_before_AAO_optimization",
+  "frozen_before_method_optimization": true,
+  "optimization_artifacts_included": false,
+  "review_package_note": "This bundle contains the benchmark and WebMall runtime before provider-side method optimization. It is not a result package.",
+  "release_readiness": {
+    "data_and_runtime_quality": "PASS",
+    "public_release_legal_review": "PENDING",
+    "private_labels_publicly_separated": "REQUIRED"
+  },
+  "product_display_names": "Readable synthetic offer titles derived from source task instructions; not manufacturer/catalog titles",
+  "talent_profile_skill_bundle_repairs": {
+    "records_augmented": 402,
+    "method": "Added one O*NET taxonomy skill not in task requirements to repeated synthetic profile skill bundles; no required-skill evidence or gold assignment changed."
+  },
+  "query_style_variation": {
+    "products": 8,
+    "services": 12,
+    "talent": 10,
+    "assignment": "deterministic task_id hash modulo template count, independent of gold labels"
+  },
+  "synthetic_listing_titles": "Globally unique task-slot display names for 5,000 product and 5,000 service entities; clearly marked synthetic and not upstream merchant/service names",
+  "split_policy": {
+    "per_domain_counts": {
+      "development": 250,
+      "validation": 250,
+      "test": 500
+    },
+    "products": "source ASIN disjoint across splits",
+    "talent": "O*NET-SOC code group-disjoint across splits",
+    "services": "task-level split; synthetic inventory IDs are task-local",
+    "assignment": "deterministic SHA-256 ordering of source groups, preserving exact counts"
+  },
+  "root_license_status": "pending_author_selection",
+  "distribution_notes": {
+    "private_labels": "withheld and distributed separately to authorized evaluators",
+    "raw_webshop_snapshot": "withheld pending confirmation of upstream data redistribution rights",
+    "derived_product_facts": "included in task/detail records; confirm redistribution scope before public release",
+    "onet_snapshot": "included with O*NET 28.0 attribution and CC BY 4.0 notice",
+    "formal_release": "candidate package only; legal and root-license review remain pending"
+  }
+}

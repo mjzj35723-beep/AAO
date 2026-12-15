@@ -1,0 +1,16 @@
+{
+  "method": "Counterexample-Guided Affordance Compilation",
+  "abbreviation": "CGAC",
+  "rule_lifting_module": "Counterexample-to-Rule Lifting (CRL)",
+  "paper_reference": "AAO (56).pdf, Section 4.2, Algorithm 1, Appendix A.1",
+  "entrypoint": "aao-staging/tools/run_cgac_paper56_pilot.py",
+  "benchmark_path_from_release_root": "benchmark",
+  "runtime_dependencies": "Python standard library",
+  "method_parameters": {
+    "minimum_provider_support": 3,
+    "promotion_validation_clusters": 6,
+    "test_time_repair": false,
+    "heldout_first_compile_only": true
+  },
+  "fixture_scope": "deterministic missing-argument software mechanism check; not real-agent performance"
+}

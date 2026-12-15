@@ -1,0 +1,9 @@
+O*NET 28.0 source attribution
+
+The Skills.xlsx and Occupation_Data.xlsx snapshots are derived from the O*NET 28.0 Database (August 2023).
+Source: U.S. Department of Labor, Employment and Training Administration, National Center for O*NET Development.
+Database license: Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Database license page: https://www.onetcenter.org/license_db.html
+
+This benchmark adds controlled synthetic profiles and does not claim that the synthetic profiles are real people.

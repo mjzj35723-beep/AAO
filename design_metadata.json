@@ -1,0 +1,52 @@
+{
+  "benchmark_id": "AAO-Bench-WebMall-v14.3-SourceGroundedEvidence-Fixed",
+  "source_benchmark": "AAO-Bench-WebMall-v14.2-EvidenceComplete",
+  "condition": "source_grounded_evidence_complete",
+  "gold_rule": "The selected provider/entity must explicitly document every hard requirement.",
+  "decoy_rule": "Each decoy is compatible with every disclosed field but omits exactly one hard field; omitted evidence is not treated as false.",
+  "visibility": "All four providers and all five entities are supplied in full AgentOnly input.",
+  "no_artificial_provider_suppression": true,
+  "private_labels_separated": true,
+  "explicit_requirements": {
+    "services": "The capacity threshold is stated directly in the request.",
+    "talent": "The complete required-skill set is stated directly in the request."
+  },
+  "sources": [
+    {
+      "dataset": "WebShop",
+      "citation": "Yao et al., WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+      "paper": "https://arxiv.org/abs/2207.01206",
+      "repository": "https://github.com/princeton-nlp/webshop",
+      "used_file": "benchmark/source_cache/webshop/items_human_ins.json"
+    },
+    {
+      "dataset": "O*NET",
+      "citation": "O*NET Database, Skills and Occupation Data",
+      "repository": "https://www.onetcenter.org/database.html",
+      "used_files": [
+        "benchmark/source_cache/onet/Skills.xlsx",
+        "benchmark/source_cache/onet/Occupation_Data.xlsx"
+      ]
+    }
+  ],
+  "source_facts": {
+    "products": "WebShop human-inspection attributes; 1,000 unique ASINs with five or six selected source-backed attributes",
+    "talent": "O*NET occupation-specific skill importance; six required skills per synthetic role",
+    "services": "Existing five booking constraints plus the service type stated in the task"
+  },
+  "product_requirement_histogram": {
+    "5": 300,
+    "6": 700
+  },
+  "service_requirement_histogram": {
+    "6": 1000
+  },
+  "talent_requirement_histogram": {
+    "6": 1000
+  },
+  "source_eligibility": {
+    "webshop_unique_asins_with_at_least_five_distinct_attributes": 1591,
+    "prior_unique_asins_retained_when_eligible": 119,
+    "onet_soc_codes_with_importance_scores": 894
+  }
+}
